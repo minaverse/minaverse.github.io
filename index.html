@@ -1,20 +1,20 @@
 <!doctype html>
-<html lang="id" data-theme="light">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgNyA5NiA1OCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJMb2dvIFNSIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic3JHcmFkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzhiNWNmNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzViOGNmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyMmM1NWUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDx0ZXh0IHg9IjQ4IiB5PSIzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiCiAgICAgICAgZm9udC1mYW1pbHk9IlNvcmEsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iODAwIgogICAgICAgIGxldHRlci1zcGFjaW5nPSIxIiBmaWxsPSJ1cmwoI3NyR3JhZCkiPlNSPC90ZXh0PgogIDxnIHRyYW5zZm9ybT0icm90YXRlKC0xOCA0OCAzNikiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNzckdyYWQpIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik02IDM2IEE0MiAyMCAwIDAgMSA5MCAzNiIvPgogICAgPHBhdGggZD0iTTkwIDM2IEE0MiAyMCAwIDAgMSA2IDM2IiBzdHJva2UtZGFzaGFycmF5PSIxIDkiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjQ5IiByPSI1IiBmaWxsPSIjOGI1Y2Y2Ii8+CiAgPGNpcmNsZSBjeD0iODgiIGN5PSIyMyIgcj0iNSIgZmlsbD0iIzIyYzU1ZSIvPgogIDxyZWN0IHg9IjQ5LjciIHk9IjUwLjUiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIxLjYiIGZpbGw9IiM1YjhjZmYiIHRyYW5zZm9ybT0icm90YXRlKDQ1IDU0LjIgNTUpIi8+Cjwvc3ZnPgo=" />
-    <title>Sabar Riyanto — Portofolio</title>
+    <title>Sabar Riyanto — Portfolio</title>
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Sabar Riyanto — Portofolio">
-    <meta property="og:title" content="Sabar Riyanto — Portofolio">
-    <meta property="og:description" content="Pengembang Web & Pembuat Tools Digital">
+    <meta property="og:site_name" content="Sabar Riyanto — Portfolio">
+    <meta property="og:title" content="Sabar Riyanto — Portfolio">
+    <meta property="og:description" content="Web Developer & Digital Tools Builder">
     <meta property="og:url" content="https://minaverse.tech/">
     <meta property="og:image" content="https://minaverse.tech/og-image.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Sabar Riyanto — Portofolio">
-    <meta name="twitter:description" content="Pengembang Web & Pembuat Tools Digital">
+    <meta name="twitter:title" content="Sabar Riyanto — Portfolio">
+    <meta name="twitter:description" content="Web Developer & Digital Tools Builder">
     <meta name="twitter:image" content="https://minaverse.tech/og-image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -449,8 +449,8 @@
         </nav>
         <div class="nav-tools">
           <div class="seg" role="group" aria-label="Bahasa / Language">
-            <button type="button" id="langId" aria-pressed="true">ID</button>
-            <button type="button" id="langEn" aria-pressed="false">EN</button>
+            <button type="button" id="langId" aria-pressed="false">ID</button>
+            <button type="button" id="langEn" aria-pressed="true">EN</button>
           </div>
           <button type="button" class="icon-btn" id="themeBtn" aria-label="Mode terang/gelap — Light/dark mode"></button>
           <a class="btn btn-glass nav-cta" href="#contact"><span data-i18n="navCta">Hubungi Saya</span>
@@ -943,7 +943,7 @@
         }
       };
 
-      var lang = "id";
+      var lang = "en";
       function applyLang(next) {
         lang = next;
         var dict = I18N[lang];
@@ -1043,7 +1043,7 @@
       updateSendLink();
 
       document.getElementById("year").textContent = new Date().getFullYear();
-      applyLang("id");
+      applyLang("en");
     </script>
   </body>
 </html>
