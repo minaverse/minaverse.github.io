@@ -512,7 +512,9 @@
         .float-b small { grid-column: 1; font-size: 10px; }
         .float-b b { grid-column: 1; font-size: 14.5px; margin: 2px 0 0; white-space: nowrap; }
         .float-b svg { grid-column: 2; grid-row: 1 / span 2; width: 92px; height: 24px; }
-        .sparkle-orb { left: 8px; bottom: 72px; width: 44px; height: 44px; }
+        /* Orb straddles the photo's left edge (half in, half out) so it
+           sits on the frame instead of over the shoulder/body. */
+        .sparkle-orb { left: -22px; bottom: 72px; width: 44px; height: 44px; }
         .sparkle-orb svg { width: 19px; height: 19px; }
         .about-grid { grid-template-columns: 1fr; grid-template-rows: none; row-gap: 24px; }
         .about-grid > div { display: block; grid-row: auto; }
